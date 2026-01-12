@@ -1,0 +1,109 @@
+{
+  "personal": {
+    "name": "Jane Doe",
+    "title": "Full Stack Developer",
+    "bio": "Building scalable web applications with modern technologies. Passionate about UI/UX and server-side performance.",
+    "experience_years": 5,
+    "about_description": "I am a Full Stack Developer with 5 years of experience in building digital products. I specialize in the MERN stack and Cloud Architecture. I believe in writing clean, maintainable code and creating intuitive user experiences. When I'm not coding, I'm contributing to open source or exploring new design trends.",
+    "email": "jane.doe@example.com",
+    "profileImageUrl": "https://res.cloudinary.com/dncnvqrc6/image/upload/v1768110947/profile_dj83my.webp"
+  },
+  "personal_optional": {
+    "phone": "+1 (555) 000-0000",
+    "location": "New York, NY",
+    "website": "https://example.com",
+    "linkedin": "https://linkedin.com/in/janedoe",
+    "github": "https://github.com/janedoe"
+  },
+  "skill_categories": [
+    {
+      "category": "Frontend",
+      "description": "Creating responsive and interactive user interfaces.",
+      "technologies": ["React", "TypeScript", "Tailwind CSS", "Next.js"]
+    },
+    {
+      "category": "Backend",
+      "description": "Building robust APIs and server-side logic.",
+      "technologies": ["Node.js", "Python", "PostgreSQL", "AWS"]
+    },
+    {
+      "category": "Tools",
+      "description": " streamlining development and deployment workflows.",
+      "technologies": ["Git", "Docker", "Figma", "Jira"]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Senior Developer",
+      "company": "Acme Corp",
+      "period": "2022 - Present",
+      "description": "Led a team of 5 developers to rebuild the core legacy platform using Next.js and Microservices."
+    },
+    {
+      "title": "Developer",
+      "company": "Tech Startup",
+      "period": "2020 - 2022",
+      "description": "Developed and maintained the company's main e-commerce platform, improving load times by 40%."
+    },
+    {
+      "title": "Junior Developer",
+      "company": "Digital Agency",
+      "period": "2019 - 2020",
+      "description": "Collaborated with designers to implement pixel-perfect landing pages for high-profile clients."
+    }
+  ],
+  "projects": [
+    {
+      "title": "SaaS Dashboard",
+      "description": "A comprehensive analytics dashboard for social media management, featuring real-time data visualization.",
+      "technologies": ["React", "Node.js", "MongoDB"],
+      "imageUrl": "https://res.cloudinary.com/dncnvqrc6/image/upload/v1768111420/project1_uu4kwf.webp"
+    },
+    {
+      "title": "Fintech API",
+      "description": "A high-frequency trading API built with Python, capable of handling thousands of requests per second.",
+      "technologies": ["Python", "FastAPI", "PostgreSQL"],
+      "imageUrl": "https://res.cloudinary.com/dncnvqrc6/image/upload/v1768111419/project2_pewnd0.webp"
+    },
+    {
+      "title": "Cloud Infrastructure",
+      "description": "An automated deployment pipeline for containerized applications using AWS and Docker.",
+      "technologies": ["TypeScript", "AWS", "Docker"],
+      "imageUrl": "https://res.cloudinary.com/dncnvqrc6/image/upload/v1768111419/project3_ba9up2.webp"
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "B.S. Computer Science",
+      "year": "2019",
+      "details": "Graduated with Honors, specialized in Distributed Systems."
+    },
+    {
+      "institution": "Online Academy",
+      "degree": "Full Stack Certification",
+      "year": "2020",
+      "details": "Intensive bootcamp covering MERN stack and System Design."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "John Smith",
+      "title": "CEO, Acme Corp",
+      "review": "Jane is an exceptional developer who brings both technical expertise and creative problem-solving to the table."
+    },
+    {
+      "name": "Sarah Johnson",
+      "title": "Product Manager, Tech Startup",
+      "review": "Working with Jane was a pleasure. She consistently delivered high-quality code and communicated effectively."
+    },
+    {
+      "name": "Mike Wilson",
+      "title": "CTO, Digital Agency",
+      "review": "Jane's attention to detail and dedication to performance optimization significantly improved our client satisfaction."
+    }
+  ],
+  "customizations": {
+    "primaryColor": "#f97316"
+  }
+}
